@@ -1,19 +1,26 @@
 fun main() {
-    print("Digite dosi Numeros: ")
-    var Number1 = readln()
-    var Number2 = readln()
+    print("Digite dois números: ")
+    val number1 = readln().toDouble()
+    val number2 = readln().toDouble()
 
+    println("Você escolheu esses dois números: $number1 e $number2")
+    println("Agora escolha:")
+    println("1 - Multiplicar")
+    println("2 - Subtrair")
+    println("3 - Dividir")
+    println("4 - Adicionar")
 
+    val escolha = readln().toInt()
 
-    println("Você Escolheu esses dois Numeros: $Number1 e $Number2")
-    println("Agora escolha se quer 1 - Multiplicar, 2 - Subtrair, 3 - Dividir ou 4 - Adicionar")
-
-    var escolha = readln()
-
-    if (escolha == 1){
-
-
-    }else{}
-
-
+    if (escolha == 1) {
+        println("Resultado: ${number1 * number2}")
+    } else if (escolha == 2) {
+        println("Resultado: ${number1 - number2}")
+    } else if (escolha == 3) {
+        println("Resultado: ${number1 / number2}")
+    } else if (escolha == 4) {
+        println("Resultado: ${number1 + number2}")
+    } else {
+        println("Opção inválida")
+    }
 }
