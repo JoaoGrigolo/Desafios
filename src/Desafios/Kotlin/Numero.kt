@@ -1,3 +1,5 @@
+package Desafios.Kotlin
+
 fun main() {
     print("Digite dosi Numeros: ")
     var Number1 = readln()
@@ -10,10 +12,7 @@ fun main() {
 
     var escolha = readln()
 
-    if (escolha == 1){
 
-
-    }else{}
 
 
 }
